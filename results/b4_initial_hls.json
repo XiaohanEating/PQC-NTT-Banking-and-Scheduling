@@ -1,0 +1,34 @@
+{
+  "block": "B4 (initial HLS run)",
+  "tool": "v++ --mode hls (Vitis 2025.2)",
+  "target_part": "xc7z020clg400-1",
+  "target_clock_ns": 10,
+  "config": {"P": 4, "B": 8, "R": 1},
+  "results": {
+    "kyber_ntt_naive": {
+      "total_latency_cycles_estimate": 2684354591,
+      "ii_violation": "Memory Dependency, II=40",
+      "BRAM": 1, "DSP": 12, "FF": 1871, "LUT": 4041,
+      "synth_wallclock_s": 44,
+      "issue": "Variable loop bound (len = 128 >> stage) prevents HLS from inferring tight trip count — latency estimate is HLS's pessimistic worst-case (~2^31), not algorithmic latency."
+    },
+    "kyber_ntt_full": {
+      "total_latency_cycles_estimate": 262157,
+      "ii_violation": "Timing (clock budget)",
+      "BRAM": 1, "DSP": 12, "FF": 1531, "LUT": 3894,
+      "synth_wallclock_s": 44,
+      "issue": "Constant outer-stage count (s<7) lets HLS bound inner trip count better, but still emits worst-case ~2^18 cycles. Need LOOP_TRIPCOUNT pragma or full per-stage unrolling for accurate numbers."
+    }
+  },
+  "preliminary_resource_delta": {
+    "LUT_full_vs_naive": "-3.6%",
+    "FF_full_vs_naive": "-18.2%",
+    "DSP_BRAM": "identical"
+  },
+  "next_steps": [
+    "Add #pragma HLS LOOP_TRIPCOUNT to BFLY loops to give HLS the analytical trip count from src/.",
+    "OR rewrite kernels using a flat schedule_table[896] of (a_addr,b_addr,zeta_idx) tuples — single bounded loop, II=1 achievable.",
+    "Re-synthesize, then report meaningful (algorithmic) latency comparison.",
+    "Optionally enable C/RTL co-simulation (cosim) for cycle-accurate numbers."
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "block": "B4 v2 (schedule-table HLS, real numbers)",
+  "tool": "v++ --mode hls (Vitis 2025.2)",
+  "target_part": "xc7z020clg400-1",
+  "target_clock_ns": 10,
+  "config": {"P": 4, "B": 8, "R": 1},
+  "kernel": "mlkem_ntt",
+  "comment": "Both kernels use the same flat schedule-table form with ping-pong banked buffers. Naive vs full differ only in (a) the schedule order, (b) the per-stage layout encoded in the table, and (c) whether HLS DEPENDENCE inter false is asserted. The dependence pragma is safe for full because conflict-aware scheduling + stage-aware banking guarantee no two consecutive butterflies access the same physical bank.",
+  "results": {
+    "naive": {
+      "scheduler": "naive", "banking": "natural",
+      "total_latency_cycles": 2254,
+      "total_latency_us_at_100MHz": 22.54,
+      "stage_0_cycles": 264,
+      "stage_0_II": 2,
+      "stage_0_violation": "Memory Dependency",
+      "BRAM": 9, "DSP": 21, "FF": 3230, "LUT": 7706,
+      "synth_wallclock_s": 53
+    },
+    "full": {
+      "scheduler": "conflict_aware", "banking": "stage_aware",
+      "total_latency_cycles": 1492,
+      "total_latency_us_at_100MHz": 14.92,
+      "stage_0_cycles": 137,
+      "stage_0_II": 1,
+      "stage_0_violation": null,
+      "BRAM": 9, "DSP": 21, "FF": 5117, "LUT": 8206,
+      "synth_wallclock_s": 53
+    }
+  },
+  "comparison": {
+    "speedup_full_vs_naive": 1.51,
+    "stage_0_speedup": 1.93,
+    "LUT_overhead_pct": 6.5,
+    "FF_overhead_pct": 58.4,
+    "BRAM_DSP_delta": 0,
+    "ADP_full_vs_naive": "0.78x (improved)"
+  },
+  "analytical_vs_hls": {
+    "analytical_speedup_predicted": 1.71,
+    "hls_speedup_measured": 1.51,
+    "residual_gap_explanation": "HLS overhead: 256-cycle LOAD + 256-cycle STORE phases that the analytical model doesn't include, plus pipeline fill cycles (8 per stage × 7 stages = 56)."
+  },
+  "criteria_check": {
+    "plan_C3_full_method_reduces_HLS_latency_20pct": "PASS (33.8% reduction)",
+    "plan_C3_full_method_improves_ADP": "PASS (~22% ADP improvement)",
+    "plan_C3_analytical_correlates_with_HLS_ranking": "PASS (both predict full > naive; magnitudes within 13%)"
+  }
+}

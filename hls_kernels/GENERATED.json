@@ -1,0 +1,42 @@
+{
+  "generated": [
+    {
+      "kernel": "mlkem_ntt",
+      "P": 4,
+      "B": 8,
+      "R": 1,
+      "alphas": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "files": [
+        ".Xil",
+        ".hls.failed",
+        "kyber_ntt_full.cfg",
+        "kyber_ntt_full.cpp",
+        "kyber_ntt_full.h",
+        "kyber_ntt_naive.cfg",
+        "kyber_ntt_naive.cpp",
+        "kyber_ntt_naive.h",
+        "kyber_ntt_naive_proj",
+        "kyber_ntt_tb.cpp",
+        "run_all_hls.bat",
+        "run_all_hls.sh"
+      ]
+    },
+    {
+      "kernel": "mldsa_ntt",
+      "P": 4,
+      "B": 8,
+      "R": 1,
+      "files": [
+        "dsa_ntt_naive.cpp"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,434 @@
+{
+  "mlkem_intt": {
+    "naive": {
+      "total_latency_cycles": 2259,
+      "total_latency_us_at_100MHz": 22.59,
+      "est_clock_ns": null,
+      "BRAM_18K": 9,
+      "DSP": 24,
+      "FF": 11881,
+      "LUT": 13414,
+      "per_stage": {
+        "stage_0": {
+          "rpt": "kyber_intt_naive_Pipeline_VITIS_LOOP_1003_4_csynth.rpt",
+          "cycles": 264,
+          "ii": 2,
+          "ii_target": 1,
+          "violation": null
+        },
+        "stage_1": {
+          "rpt": "kyber_intt_naive_Pipeline_VITIS_LOOP_1017_5_csynth.rpt",
+          "cycles": 264,
+          "ii": 2,
+          "ii_target": 1,
+          "violation": null
+        },
+        "stage_2": {
+          "rpt": "kyber_intt_naive_Pipeline_VITIS_LOOP_1031_6_csynth.rpt",
+          "cycles": 264,
+          "ii": 2,
+          "ii_target": 1,
+          "violation": null
+        },
+        "stage_3": {
+          "rpt": "kyber_intt_naive_Pipeline_VITIS_LOOP_1045_7_csynth.rpt",
+          "cycles": 264,
+          "ii": 2,
+          "ii_target": 1,
+          "violation": null
+        },
+        "stage_4": {
+          "rpt": "kyber_intt_naive_Pipeline_VITIS_LOOP_961_1_csynth.rpt",
+          "cycles": 264,
+          "ii": 2,
+          "ii_target": 1,
+          "violation": null
+        },
+        "stage_5": {
+          "rpt": "kyber_intt_naive_Pipeline_VITIS_LOOP_975_2_csynth.rpt",
+          "cycles": 136,
+          "ii": 1,
+          "ii_target": 1,
+          "violation": null
+        },
+        "stage_6": {
+          "rpt": "kyber_intt_naive_Pipeline_VITIS_LOOP_989_3_csynth.rpt",
+          "cycles": 264,
+          "ii": 2,
+          "ii_target": 1,
+          "violation": null
+        }
+      },
+      "status": "done"
+    },
+    "full": {
+      "total_latency_cycles": 1498,
+      "total_latency_us_at_100MHz": 14.98,
+      "est_clock_ns": null,
+      "BRAM_18K": 9,
+      "DSP": 24,
+      "FF": 13788,
+      "LUT": 14106,
+      "per_stage": {
+        "stage_0": {
+          "rpt": "kyber_intt_full_Pipeline_VITIS_LOOP_1007_4_csynth.rpt",
+          "cycles": 137,
+          "ii": 1,
+          "ii_target": 1,
+          "violation": null
+        },
+        "stage_1": {
+          "rpt": "kyber_intt_full_Pipeline_VITIS_LOOP_1022_5_csynth.rpt",
+          "cycles": 137,
+          "ii": 1,
+          "ii_target": 1,
+          "violation": null
+        },
+        "stage_2": {
+          "rpt": "kyber_intt_full_Pipeline_VITIS_LOOP_1037_6_csynth.rpt",
+          "cycles": 137,
+          "ii": 1,
+          "ii_target": 1,
+          "violation": null
+        },
+        "stage_3": {
+          "rpt": "kyber_intt_full_Pipeline_VITIS_LOOP_1052_7_csynth.rpt",
+          "cycles": 137,
+          "ii": 1,
+          "ii_target": 1,
+          "violation": null
+        },
+        "stage_4": {
+          "rpt": "kyber_intt_full_Pipeline_VITIS_LOOP_962_1_csynth.rpt",
+          "cycles": 137,
+          "ii": 1,
+          "ii_target": 1,
+          "violation": null
+        },
+        "stage_5": {
+          "rpt": "kyber_intt_full_Pipeline_VITIS_LOOP_977_2_csynth.rpt",
+          "cycles": 137,
+          "ii": 1,
+          "ii_target": 1,
+          "violation": null
+        },
+        "stage_6": {
+          "rpt": "kyber_intt_full_Pipeline_VITIS_LOOP_992_3_csynth.rpt",
+          "cycles": 137,
+          "ii": 1,
+          "ii_target": 1,
+          "violation": null
+        }
+      },
+      "status": "done"
+    }
+  },
+  "mldsa_ntt": {
+    "naive": {
+      "total_latency_cycles": 2551,
+      "total_latency_us_at_100MHz": 25.51,
+      "est_clock_ns": null,
+      "BRAM_18K": 42,
+      "DSP": 11,
+      "FF": 22529,
+      "LUT": 15784,
+      "per_stage": {
+        "stage_0": {
+          "rpt": "dsa_ntt_naive_Pipeline_VITIS_LOOP_1092_1_csynth.rpt",
+          "cycles": 268,
+          "ii": 2,
+          "ii_target": 1,
+          "violation": null
+        },
+        "stage_1": {
+          "rpt": "dsa_ntt_naive_Pipeline_VITIS_LOOP_1106_2_csynth.rpt",
+          "cycles": 268,
+          "ii": 2,
+          "ii_target": 1,
+          "violation": null
+        },
+        "stage_2": {
+          "rpt": "dsa_ntt_naive_Pipeline_VITIS_LOOP_1120_3_csynth.rpt",
+          "cycles": 268,
+          "ii": 2,
+          "ii_target": 1,
+          "violation": null
+        },
+        "stage_3": {
+          "rpt": "dsa_ntt_naive_Pipeline_VITIS_LOOP_1134_4_csynth.rpt",
+          "cycles": 268,
+          "ii": 2,
+          "ii_target": 1,
+          "violation": null
+        },
+        "stage_4": {
+          "rpt": "dsa_ntt_naive_Pipeline_VITIS_LOOP_1148_5_csynth.rpt",
+          "cycles": 268,
+          "ii": 2,
+          "ii_target": 1,
+          "violation": null
+        },
+        "stage_5": {
+          "rpt": "dsa_ntt_naive_Pipeline_VITIS_LOOP_1162_6_csynth.rpt",
+          "cycles": 139,
+          "ii": 1,
+          "ii_target": 1,
+          "violation": null
+        },
+        "stage_6": {
+          "rpt": "dsa_ntt_naive_Pipeline_VITIS_LOOP_1176_7_csynth.rpt",
+          "cycles": 268,
+          "ii": 2,
+          "ii_target": 1,
+          "violation": null
+        },
+        "stage_7": {
+          "rpt": "dsa_ntt_naive_Pipeline_VITIS_LOOP_1190_8_csynth.rpt",
+          "cycles": 268,
+          "ii": 2,
+          "ii_target": 1,
+          "violation": null
+        }
+      },
+      "status": "done"
+    },
+    "full": {
+      "total_latency_cycles": 1655,
+      "total_latency_us_at_100MHz": 16.55,
+      "est_clock_ns": null,
+      "BRAM_18K": 42,
+      "DSP": 11,
+      "FF": 24563,
+      "LUT": 16003,
+      "per_stage": {
+        "stage_0": {
+          "rpt": "dsa_ntt_full_Pipeline_VITIS_LOOP_1093_1_csynth.rpt",
+          "cycles": 140,
+          "ii": 1,
+          "ii_target": 1,
+          "violation": null
+        },
+        "stage_1": {
+          "rpt": "dsa_ntt_full_Pipeline_VITIS_LOOP_1108_2_csynth.rpt",
+          "cycles": 140,
+          "ii": 1,
+          "ii_target": 1,
+          "violation": null
+        },
+        "stage_2": {
+          "rpt": "dsa_ntt_full_Pipeline_VITIS_LOOP_1123_3_csynth.rpt",
+          "cycles": 140,
+          "ii": 1,
+          "ii_target": 1,
+          "violation": null
+        },
+        "stage_3": {
+          "rpt": "dsa_ntt_full_Pipeline_VITIS_LOOP_1138_4_csynth.rpt",
+          "cycles": 140,
+          "ii": 1,
+          "ii_target": 1,
+          "violation": null
+        },
+        "stage_4": {
+          "rpt": "dsa_ntt_full_Pipeline_VITIS_LOOP_1153_5_csynth.rpt",
+          "cycles": 140,
+          "ii": 1,
+          "ii_target": 1,
+          "violation": null
+        },
+        "stage_5": {
+          "rpt": "dsa_ntt_full_Pipeline_VITIS_LOOP_1168_6_csynth.rpt",
+          "cycles": 139,
+          "ii": 1,
+          "ii_target": 1,
+          "violation": null
+        },
+        "stage_6": {
+          "rpt": "dsa_ntt_full_Pipeline_VITIS_LOOP_1183_7_csynth.rpt",
+          "cycles": 140,
+          "ii": 1,
+          "ii_target": 1,
+          "violation": null
+        },
+        "stage_7": {
+          "rpt": "dsa_ntt_full_Pipeline_VITIS_LOOP_1198_8_csynth.rpt",
+          "cycles": 140,
+          "ii": 1,
+          "ii_target": 1,
+          "violation": null
+        }
+      },
+      "status": "done"
+    }
+  },
+  "mldsa_intt": {
+    "naive": {
+      "total_latency_cycles": 2551,
+      "total_latency_us_at_100MHz": 25.51,
+      "est_clock_ns": null,
+      "BRAM_18K": 42,
+      "DSP": 13,
+      "FF": 22696,
+      "LUT": 15816,
+      "per_stage": {
+        "stage_0": {
+          "rpt": "dsa_intt_naive_Pipeline_VITIS_LOOP_1092_1_csynth.rpt",
+          "cycles": 268,
+          "ii": 2,
+          "ii_target": 1,
+          "violation": null
+        },
+        "stage_1": {
+          "rpt": "dsa_intt_naive_Pipeline_VITIS_LOOP_1106_2_csynth.rpt",
+          "cycles": 268,
+          "ii": 2,
+          "ii_target": 1,
+          "violation": null
+        },
+        "stage_2": {
+          "rpt": "dsa_intt_naive_Pipeline_VITIS_LOOP_1120_3_csynth.rpt",
+          "cycles": 139,
+          "ii": 1,
+          "ii_target": 1,
+          "violation": null
+        },
+        "stage_3": {
+          "rpt": "dsa_intt_naive_Pipeline_VITIS_LOOP_1134_4_csynth.rpt",
+          "cycles": 268,
+          "ii": 2,
+          "ii_target": 1,
+          "violation": null
+        },
+        "stage_4": {
+          "rpt": "dsa_intt_naive_Pipeline_VITIS_LOOP_1148_5_csynth.rpt",
+          "cycles": 268,
+          "ii": 2,
+          "ii_target": 1,
+          "violation": null
+        },
+        "stage_5": {
+          "rpt": "dsa_intt_naive_Pipeline_VITIS_LOOP_1162_6_csynth.rpt",
+          "cycles": 268,
+          "ii": 2,
+          "ii_target": 1,
+          "violation": null
+        },
+        "stage_6": {
+          "rpt": "dsa_intt_naive_Pipeline_VITIS_LOOP_1176_7_csynth.rpt",
+          "cycles": 268,
+          "ii": 2,
+          "ii_target": 1,
+          "violation": null
+        },
+        "stage_7": {
+          "rpt": "dsa_intt_naive_Pipeline_VITIS_LOOP_1190_8_csynth.rpt",
+          "cycles": 268,
+          "ii": 2,
+          "ii_target": 1,
+          "violation": null
+        }
+      },
+      "status": "done"
+    },
+    "full": {
+      "total_latency_cycles": 1656,
+      "total_latency_us_at_100MHz": 16.56,
+      "est_clock_ns": null,
+      "BRAM_18K": 42,
+      "DSP": 13,
+      "FF": 24767,
+      "LUT": 16219,
+      "per_stage": {
+        "stage_0": {
+          "rpt": "dsa_intt_full_Pipeline_VITIS_LOOP_1093_1_csynth.rpt",
+          "cycles": 140,
+          "ii": 1,
+          "ii_target": 1,
+          "violation": null
+        },
+        "stage_1": {
+          "rpt": "dsa_intt_full_Pipeline_VITIS_LOOP_1108_2_csynth.rpt",
+          "cycles": 140,
+          "ii": 1,
+          "ii_target": 1,
+          "violation": null
+        },
+        "stage_2": {
+          "rpt": "dsa_intt_full_Pipeline_VITIS_LOOP_1123_3_csynth.rpt",
+          "cycles": 140,
+          "ii": 1,
+          "ii_target": 1,
+          "violation": null
+        },
+        "stage_3": {
+          "rpt": "dsa_intt_full_Pipeline_VITIS_LOOP_1138_4_csynth.rpt",
+          "cycles": 140,
+          "ii": 1,
+          "ii_target": 1,
+          "violation": null
+        },
+        "stage_4": {
+          "rpt": "dsa_intt_full_Pipeline_VITIS_LOOP_1153_5_csynth.rpt",
+          "cycles": 140,
+          "ii": 1,
+          "ii_target": 1,
+          "violation": null
+        },
+        "stage_5": {
+          "rpt": "dsa_intt_full_Pipeline_VITIS_LOOP_1168_6_csynth.rpt",
+          "cycles": 140,
+          "ii": 1,
+          "ii_target": 1,
+          "violation": null
+        },
+        "stage_6": {
+          "rpt": "dsa_intt_full_Pipeline_VITIS_LOOP_1183_7_csynth.rpt",
+          "cycles": 140,
+          "ii": 1,
+          "ii_target": 1,
+          "violation": null
+        },
+        "stage_7": {
+          "rpt": "dsa_intt_full_Pipeline_VITIS_LOOP_1198_8_csynth.rpt",
+          "cycles": 140,
+          "ii": 1,
+          "ii_target": 1,
+          "violation": null
+        }
+      },
+      "status": "done"
+    }
+  },
+  "mlkem_ntt": {
+    "naive": {
+      "scheduler": "naive",
+      "banking": "natural",
+      "total_latency_cycles": 2254,
+      "total_latency_us_at_100MHz": 22.54,
+      "stage_0_cycles": 264,
+      "stage_0_II": 2,
+      "stage_0_violation": "Memory Dependency",
+      "BRAM": 9,
+      "DSP": 21,
+      "FF": 3230,
+      "LUT": 7706,
+      "synth_wallclock_s": 53,
+      "status": "done"
+    },
+    "full": {
+      "scheduler": "conflict_aware",
+      "banking": "stage_aware",
+      "total_latency_cycles": 1492,
+      "total_latency_us_at_100MHz": 14.92,
+      "stage_0_cycles": 137,
+      "stage_0_II": 1,
+      "stage_0_violation": null,
+      "BRAM": 9,
+      "DSP": 21,
+      "FF": 5117,
+      "LUT": 8206,
+      "synth_wallclock_s": 53,
+      "status": "done"
+    }
+  }
+}

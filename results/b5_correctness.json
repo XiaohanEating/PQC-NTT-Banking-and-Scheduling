@@ -1,0 +1,38 @@
+{
+  "block": "B5",
+  "claim": "C3, C4 (correctness/equivalence)",
+  "n_random_per_kernel": 10,
+  "seed": 42,
+  "kernels": {
+    "mlkem": {
+      "edge_cases": {
+        "all_zeros": "PASS",
+        "all_ones": "PASS",
+        "all_q_minus_1": "PASS",
+        "alternating_small_large": "PASS",
+        "single_coeff": "PASS"
+      },
+      "random_roundtrip_pass": 10,
+      "random_roundtrip_fail": 0,
+      "random_linearity_pass": 10,
+      "random_linearity_fail": 0,
+      "elapsed_s": 0.06,
+      "verdict": "PASS"
+    },
+    "mldsa": {
+      "edge_cases": {
+        "all_zeros": "PASS",
+        "all_ones": "PASS",
+        "all_q_minus_1": "PASS",
+        "alternating_small_large": "PASS",
+        "single_coeff": "PASS"
+      },
+      "random_roundtrip_pass": 10,
+      "random_roundtrip_fail": 0,
+      "random_linearity_pass": 10,
+      "random_linearity_fail": 0,
+      "elapsed_s": 0.06,
+      "verdict": "PASS"
+    }
+  }
+}

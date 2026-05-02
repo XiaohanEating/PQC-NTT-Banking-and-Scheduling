@@ -1,0 +1,45 @@
+# Paper and figure artifacts
+paper/
+figure/
+figures/
+
+# Local vendored Python environment/dependencies
+pylibs/
+
+# Local upstream/reference checkout. Avoid publishing it as an accidental gitlink.
+base_repo/
+
+# Python caches and test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# HLS/Vitis generated project artifacts
+hls_kernels/**/*_proj/
+hls_kernels/**/logs/
+hls_kernels/**/reports/
+hls_kernels/**/*.zip
+hls_kernels/**/*.log
+hls_kernels/**/*.rpt
+hls_kernels/**/*.jou
+hls_kernels/**/*.str
+hls_kernels/**/*.hlscompile_summary
+hls_kernels/**/vitis-comp.json
+
+# Generic build and editor artifacts
+build/
+dist/
+*.egg-info/
+.idea/
+.vscode/
+*.tmp
+*.bak
+Thumbs.db
+.DS_Store

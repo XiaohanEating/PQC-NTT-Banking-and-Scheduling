@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "PQC NTT Banking and Scheduling Experiments"
+message: "If you use this code, please cite the associated paper."
+type: software
+authors:
+  - family-names: "TODO"
+    given-names: "TODO"
+repository-code: "https://github.com/TODO/TODO"
+date-released: 2026-05-02
+license: "NOASSERTION"
